@@ -21,10 +21,12 @@ export default function About() {
         </div>
 
         <div className="w-[50%] min-h-[140vh] flex flex-col justify-center items-center py-8">
-          <h2 className="text-xl font-bold text-white">About Me</h2>
-          <h1 className="text-3xl font-extrabold text-white">Who Am I</h1>
+          <h2 className="text-2xl font-bold text-white">About Me</h2>
+          <h1 className="text-6xl font-extrabold text-yellow-500">
+            Who <span className="text-white">Am I</span>{" "}
+          </h1>
 
-          <p className=" font-bold text-white/80 py-4 text-base leading-8">
+          <p className=" font-bold text-white  py-4 text-xl leading-8">
             Hello, &apos;m Ngalaka Gift, a passionate Full-Stack Developer
             specializing in building modern, responsive, user-friendly, and
             interactive web applications. I have a strong passion for

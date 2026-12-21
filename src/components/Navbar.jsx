@@ -19,7 +19,7 @@ export default function Navbar() {
 
       <div>
         {/* Navbar */}
-        <header className=" fixed top-0 z-50 flex h-17.5 w-full items-center justify-between gap-2 bg-blue-950 px-4 sm:px-6 lg:px-8">
+        <header className=" fixed top-0 z-50 flex h-17.5 w-full items-center justify-between gap-2 bg-blue-800 px-4 sm:px-6 lg:px-8">
           {/* Logo and Brand Name */}
           <div className="flex shrink-0 items-center justify-between gap-2 sm:gap-4">
             <Image
@@ -94,7 +94,7 @@ export default function Navbar() {
 
             <Link
               href="/contact"
-              className="w-34 rounded-lg bg-red-800 py-2 text-center text-sm font-bold text-white transition duration-300 hover:bg-red-700"
+              className="w-34 rounded-lg bg-yellow-500 py-2 text-center text-sm font-bold text-white transition duration-300 hover:bg-red-700"
             >
               LETS TALK
             </Link>

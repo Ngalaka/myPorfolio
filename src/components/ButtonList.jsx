@@ -2,7 +2,7 @@ import React from "react";
 
 export default function ButtonList({ buttonObj, buttonBg, buttonColor }) {
   const colors = {
-    orange: "bg-orange-600",
+    orange: "bg-yellow-600",
     red: "transparent",
     white: "text-white",
     black: "text-white",
