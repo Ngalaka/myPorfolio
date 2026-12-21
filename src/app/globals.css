@@ -24,3 +24,82 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+.background {
+  width: 100%;
+  height: 100vh;
+  background-image: url("/image/bg9.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  object-fit: cover;
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+}
+
+.hero-overlay {
+  width: 100%;
+  height: 100vh;
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.2);
+  z-index: 1;
+
+  /* display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px; */
+}
+
+.backgroun {
+  width: 100%;
+  min-height: 120vh;
+  background-image: url("/image/bg6.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  object-fit: cover;
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 24px 24px;
+}
+.overlay {
+  width: 100%;
+  min-height: 120vh;
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.2);
+  z-index: 1;
+}
+
+.contact {
+  width: 100%;
+  min-height: 180vh;
+  background-image: url("/image/bg7.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  object-fit: cover;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 18px;
+}
+
+.overslay {
+  width: 100%;
+  min-height: 100%;
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.2);
+  z-index: 1;
+}
