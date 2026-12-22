@@ -1,10 +1,11 @@
 import React from "react";
+import { LuMessageSquareCode } from "react-icons/lu";
 
 export default function MessageDetails() {
   return (
-    <div className="w-full md:w-[60%] h-auto bg-white text-black p-6 md:p-12">
+    <div className="w-full h-auto bg-white text-black border  border-yellow-500 p-6 md:p-12 shadow-yellow-500 shadow-sm">
       <div>
-        <h1 className="text-center font-bold text-blue-800 text-2xl mb-6">
+        <h1 className="text-center font-bold text-yellow-500 text-2xl mb-6">
           Send us a message
         </h1>
 
@@ -77,9 +78,11 @@ export default function MessageDetails() {
           </div>
 
           <div className="w-100 h-auto mx-auto">
-            <button className="w-100 h-auto py-4 rounded-xl text-white font-bold cursor-pointer bg-red-800 flex justify-center items-center gap-4">
+            <button className="w-100 h-auto py-4 rounded-xl text-white font-bold cursor-pointer bg-yellow-500 flex justify-center items-center gap-4">
               Send Message
-              <span>icons</span>
+              <span>
+                <LuMessageSquareCode />
+              </span>
             </button>
           </div>
         </form>

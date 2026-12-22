@@ -4,11 +4,8 @@ import React from "react";
 export default function page() {
   return (
     <>
-      <div className="contact">
-        <div className=".overslay"></div>
-        <div>
-          <ContactDetails />
-        </div>
+      <div className="w-full h-auto bg-blue-20">
+        <ContactDetails />
       </div>
     </>
   );

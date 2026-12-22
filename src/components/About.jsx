@@ -6,8 +6,7 @@ import InformContact from "./InformContact";
 export default function About() {
   return (
     <>
-      <div className=" backgroun">
-        <div className="overlay"></div>
+      <div className="w-full h-auto flex justify-center items-center gap-4">
         <div className="w-full max-w-[500px] h-auto flex flex-col justify-center items-center px-6  mx-auto lg:my-24">
           <div className="w-[500px]  h-[500px] rounded-full ">
             <Image
@@ -21,12 +20,14 @@ export default function About() {
         </div>
 
         <div className="w-[50%] min-h-[140vh] flex flex-col justify-center items-center py-8">
-          <h2 className="text-2xl font-bold text-white">About Me</h2>
+          <h2 className="text-2xl font-bold text-yellow-500">
+            About <span className="text-blue-950">Me</span>{" "}
+          </h2>
           <h1 className="text-6xl font-extrabold text-yellow-500">
-            Who <span className="text-white">Am I</span>{" "}
+            Who <span className="text-blue-950">Am I</span>
           </h1>
 
-          <p className=" font-bold text-white  py-4 text-xl leading-8">
+          <p className=" font-bold text-black py-4 text-xl leading-8">
             Hello, &apos;m Ngalaka Gift, a passionate Full-Stack Developer
             specializing in building modern, responsive, user-friendly, and
             interactive web applications. I have a strong passion for

@@ -18,8 +18,10 @@ export default function Navbar() {
       {/* Top Blue Bar */}
 
       <div>
+        {/* <header className=" fixed top-0 z-50 flex h-auto w-full items-center justify-between gap-2 bg-blue-500 px-4 sm:px-6 lg:px-8 py-4"> */}
+        {/* Logo and Brand Name */}
         {/* Navbar */}
-        <header className=" fixed top-0 z-50 flex h-17.5 w-full items-center justify-between gap-2 bg-blue-800 px-4 sm:px-6 lg:px-8">
+        <header className="  flex h-auto w-full items-center justify-between gap-2  shadow-sm shadow-yellow-100 bg-white px-4 sm:px-6 lg:px-8 py-4">
           {/* Logo and Brand Name */}
           <div className="flex shrink-0 items-center justify-between gap-2 sm:gap-4">
             <Image
@@ -30,53 +32,53 @@ export default function Navbar() {
               className="h-8 w-8 rounded-lg object-cover sm:h-12 sm:w-12"
             />
 
-            <span className="text-base font-bold text-white sm:text-lg">
+            <span className="text-base font-bold text-yellow-500 sm:text-lg cursor-pointer">
               NOGTECH
             </span>
           </div>
 
           {/* Desktop Navigation */}
           <nav className="hidden h-auto w-180 items-center justify-between gap-2 lg:flex">
-            <div className="flex items-center justify-center gap-2 transition duration-300 ease-in-out hover:text-blue-900">
+            <div className="flex items-center justify-center gap-2 transition duration-300 ease-in-out  hover:text-yellow-500">
               <Link
                 href="/"
-                className="text-sm font-semibold text-white transition duration-300 ease-in-out hover:text-blue-100"
+                className="text-sm font-semibold text-black transition duration-300 ease-in-out hover:text-yellow-500"
               >
                 HOME
               </Link>
             </div>
 
-            <div className="flex items-center justify-center gap-2 transition duration-300 ease-in-out hover:text-blue-900">
+            <div className="flex items-center justify-center gap-2 transition duration-300 ease-in-out hover:text-yellow-500">
               <Link
                 href="/about"
-                className="text-sm font-semibold text-white transition duration-300 ease-in-out hover:text-blue-100"
+                className="text-sm font-semibold text-black transition duration-300 ease-in-out hover:text-yellow-500"
               >
                 ABOUT
               </Link>
             </div>
 
-            <div className="flex items-center justify-center gap-2 transition duration-300 ease-in-out hover:text-blue-100">
+            <div className="flex items-center justify-center gap-2 transition duration-300 ease-in-out  hover:text-yellow-500">
               <Link
-                href="/about"
-                className="text-sm font-semibold text-white transition duration-300 ease-in-out hover:text-blue-100"
+                href="workSkill"
+                className="text-sm font-semibold  text-black transition duration-300 ease-in-out  hover:text-yellow-500"
               >
                 SERVICES
               </Link>
             </div>
 
-            <div className="flex items-center justify-center gap-2 transition duration-300 ease-in-out hover:text-blue-00">
+            <div className="flex items-center justify-center gap-2 transition duration-300 ease-in-out  hover:text-yellow-500">
               <Link
                 href="/testimonial"
-                className="text-sm font-semibold text-white transition duration-300 ease-in-out hover:text-blue-100"
+                className="text-sm font-semibold text-black transition duration-300 ease-in-out hover:text-yellow-500"
               >
                 TESTIMONIAL
               </Link>
             </div>
 
-            <div className="flex items-center justify-center gap-2 transition duration-300 ease-in-out hover:text-blue-900">
+            <div className="flex items-center justify-center gap-2 transition duration-300 ease-in-out hover:text-yellow-500">
               <Link
                 href="/contact"
-                className="text-sm font-semibold text-white transition duration-300 ease-in-out hover:text-blue-100"
+                className="text-sm font-semibold text-black transition duration-300 ease-in-out hover:text-yellow-500"
               >
                 CONTACT
               </Link>
