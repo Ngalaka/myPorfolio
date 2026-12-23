@@ -129,15 +129,7 @@ export default function Navbar() {
                 onClick={closeMenu}
                 className="rounded-lg px-4 py-3 text-sm font-semibold text-gray-800 transition duration-300 hover:bg-blue-50 hover:text-blue-900"
               >
-                Home
-              </Link>
-
-              <Link
-                href="/courses"
-                onClick={closeMenu}
-                className="rounded-lg px-4 py-3 text-sm font-semibold text-gray-800 transition duration-300 hover:bg-blue-50 hover:text-blue-900"
-              >
-                Courses
+                HOME
               </Link>
 
               <Link
@@ -145,7 +137,15 @@ export default function Navbar() {
                 onClick={closeMenu}
                 className="rounded-lg px-4 py-3 text-sm font-semibold text-gray-800 transition duration-300 hover:bg-blue-50 hover:text-blue-900"
               >
-                About Us
+                ABOUT
+              </Link>
+
+              <Link
+                href="/workSkill"
+                onClick={closeMenu}
+                className="rounded-lg px-4 py-3 text-sm font-semibold text-gray-800 transition duration-300 hover:bg-blue-50 hover:text-blue-900"
+              >
+                SERVICES
               </Link>
 
               <Link
@@ -153,7 +153,7 @@ export default function Navbar() {
                 onClick={closeMenu}
                 className="rounded-lg px-4 py-3 text-sm font-semibold text-gray-800 transition duration-300 hover:bg-blue-50 hover:text-blue-900"
               >
-                Testimonial
+                TESTIMONIAL
               </Link>
 
               <Link
@@ -161,7 +161,7 @@ export default function Navbar() {
                 onClick={closeMenu}
                 className="rounded-lg px-4 py-3 text-sm font-semibold text-gray-800 transition duration-300 hover:bg-blue-50 hover:text-blue-900"
               >
-                Contact Us
+                CONTACT
               </Link>
             </nav>
 
