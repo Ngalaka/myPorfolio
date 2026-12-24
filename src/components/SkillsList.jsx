@@ -14,8 +14,12 @@ export default function SkillsList({ imageObj, skillTypeObj, progressObj }) {
             className="w-20 h-20 rounded-full"
           />
         </div>
-        <p>{skillTypeObj.skillType}</p>
-        <button>{progressObj.progress}</button>
+        <p className="font-bold text-xl text-blue-900 text-center">
+          {skillTypeObj.skillType}
+        </p>
+        <button className="w-60 h-auto rounded-2xl bg-yellow-500 text-white font-bold text-[16px]">
+          {progressObj.progress}
+        </button>
       </div>
     </div>
   );
