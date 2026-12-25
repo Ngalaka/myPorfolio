@@ -23,9 +23,10 @@ export default function Navbar() {
         {/* Navbar */}
         <header className="  flex h-auto w-full items-center justify-between gap-2  shadow-sm shadow-yellow-100 bg-white px-4 sm:px-6 lg:px-8 py-4">
           {/* Logo and Brand Name */}
+
           <div className="flex shrink-0 items-center justify-between gap-2 sm:gap-4">
             <Image
-              src="/image/logo.png"
+              src="/image/nogtech.png"
               alt="NOGTECH training"
               width={100}
               height={100}
@@ -88,15 +89,15 @@ export default function Navbar() {
           {/* Desktop Action Buttons */}
           <div className="hidden items-center justify-between gap-2 xl:flex">
             <Link
-              href="/contact"
-              className="w-34 rounded-lg bg-blue-900 py-2 text-center text-sm font-bold text-white transition duration-300 hover:bg-blue-100"
+              href="/cv/Cvdownload.pdf"
+              className="w-34 rounded-lg bg-blue-900 py-2 text-center text-sm font-bold text-white transition duration-300 hover:bg-yellow-500"
             >
-              Register
+              View Cv
             </Link>
 
             <Link
               href="/contact"
-              className="w-34 rounded-lg bg-yellow-500 py-2 text-center text-sm font-bold text-white transition duration-300 hover:bg-red-700"
+              className="w-34 rounded-lg bg-yellow-500 py-2 text-center text-sm font-bold text-white transition duration-300 hover:bg-blue-900"
             >
               LETS TALK
             </Link>
@@ -169,17 +170,17 @@ export default function Navbar() {
             {/* Desktop Action Buttons */}
             <div className="hidden shrink-0 items-center justify-between gap-2 xl:flex">
               <Link
-                href="/hireMe"
-                className="w-34 rounded-lg bg-blue-900 py-2 text-center text-sm font-bold text-white transition duration-300 hover:bg-blue-800"
+                href="/cv/Cvdownload.png"
+                className="w-34 rounded-lg bg-blue-900 py-2 text-center text-sm font-bold text-white transition duration-300 hover:yellow-blue-500"
               >
-                Register
+                View Cv
               </Link>
 
               <Link
                 href="/contact"
-                className="w-34 rounded-lg bg-red-800 py-2 text-center text-sm font-bold text-white transition duration-300 hover:bg-red-700"
+                className="w-34 rounded-lg bg-yellow-500 py-2 text-center text-sm font-bold text-white transition duration-300 hover:bg-blue-900"
               >
-                Enquire Now
+                Let Talk
               </Link>
             </div>
 
@@ -187,10 +188,10 @@ export default function Navbar() {
             <div className="flex shrink-0 items-center gap-2 xl:hidden">
               {/* Register Button */}
               <Link
-                href="/contact"
+                href="/cv/Cvdownload.pdf"
                 className="rounded-lg bg-blue-900 px-3 py-2 text-xs font-bold text-white transition duration-300 hover:bg-blue-800 sm:px-4 sm:text-sm"
               >
-                Register
+                View Cv
               </Link>
 
               {/* Hamburger / Close Button */}

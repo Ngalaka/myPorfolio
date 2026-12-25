@@ -12,6 +12,6 @@ export const button = [
     content: "VIEW MY CV",
     bg: "red",
     color: "black",
-    link: "/hireMe",
+    link: "/cv/Cvdownload.pdf",
   },
 ];
