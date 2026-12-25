@@ -37,19 +37,6 @@ export default function Testimonials() {
 
         <div>
           <span className="block font-bold text-xl text-black/70 text-center">
-            Tonton Python & Django API Web Developer in Loctech
-          </span>
-          <p>
-            Ngalaka is a talented and highly capable developer who consistently
-            demonstrates professionalism, initiative, and a strong passion for
-            his work. He is the kind of teammate who brings value not only
-            through his technical expertise but also through his positive
-            attitude and dedication to collective success.
-          </p>
-        </div>
-
-        <div>
-          <span className="block font-bold text-xl text-black/70 text-center">
             Roland Web Developer Jenga Tech Abia State, Nigeria
           </span>
           <p>
