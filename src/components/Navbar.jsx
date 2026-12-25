@@ -1,3 +1,4 @@
+
 "use client";
 
 import Image from "next/image";
@@ -15,16 +16,14 @@ export default function Navbar() {
 
   return (
     <>
-      {/* Top Blue Bar */}
+      <div className="w-full">
 
-      <div>
-        {/* <header className=" fixed top-0 z-50 flex h-auto w-full items-center justify-between gap-2 bg-blue-500 px-4 sm:px-6 lg:px-8 py-4"> */}
-        {/* Logo and Brand Name */}
-        {/* Navbar */}
-        <header className="  flex h-auto w-full items-center justify-between gap-2  shadow-sm shadow-yellow-100 bg-white px-4 sm:px-6 lg:px-8 py-4">
+        {/* Navbar Header */}
+        <header className="relative flex h-auto w-full items-center justify-between gap-2 shadow-sm shadow-yellow-100 bg-white px-4 sm:px-6 lg:px-8 py-4">
+
           {/* Logo and Brand Name */}
-
           <div className="flex shrink-0 items-center justify-between gap-2 sm:gap-4">
+
             <Image
               src="/image/nogtech.png"
               alt="NOGTECH training"
@@ -36,58 +35,52 @@ export default function Navbar() {
             <span className="text-base font-bold text-yellow-500 sm:text-lg cursor-pointer">
               NOGTECH
             </span>
+
           </div>
 
           {/* Desktop Navigation */}
           <nav className="hidden h-auto w-180 items-center justify-between gap-2 lg:flex">
-            <div className="flex items-center justify-center gap-2 transition duration-300 ease-in-out  hover:text-yellow-500">
-              <Link
-                href="/"
-                className="text-sm font-semibold text-black transition duration-300 ease-in-out hover:text-yellow-500"
-              >
-                HOME
-              </Link>
-            </div>
 
-            <div className="flex items-center justify-center gap-2 transition duration-300 ease-in-out hover:text-yellow-500">
-              <Link
-                href="/about"
-                className="text-sm font-semibold text-black transition duration-300 ease-in-out hover:text-yellow-500"
-              >
-                ABOUT
-              </Link>
-            </div>
+            <Link
+              href="/"
+              className="text-sm font-semibold text-black transition duration-300 ease-in-out hover:text-yellow-500"
+            >
+              HOME
+            </Link>
 
-            <div className="flex items-center justify-center gap-2 transition duration-300 ease-in-out  hover:text-yellow-500">
-              <Link
-                href="workSkill"
-                className="text-sm font-semibold  text-black transition duration-300 ease-in-out  hover:text-yellow-500"
-              >
-                SERVICES
-              </Link>
-            </div>
+            <Link
+              href="/about"
+              className="text-sm font-semibold text-black transition duration-300 ease-in-out hover:text-yellow-500"
+            >
+              ABOUT
+            </Link>
 
-            <div className="flex items-center justify-center gap-2 transition duration-300 ease-in-out  hover:text-yellow-500">
-              <Link
-                href="/testimonial"
-                className="text-sm font-semibold text-black transition duration-300 ease-in-out hover:text-yellow-500"
-              >
-                TESTIMONIAL
-              </Link>
-            </div>
+            <Link
+              href="/workSkill"
+              className="text-sm font-semibold text-black transition duration-300 ease-in-out hover:text-yellow-500"
+            >
+              SERVICES
+            </Link>
 
-            <div className="flex items-center justify-center gap-2 transition duration-300 ease-in-out hover:text-yellow-500">
-              <Link
-                href="/contact"
-                className="text-sm font-semibold text-black transition duration-300 ease-in-out hover:text-yellow-500"
-              >
-                CONTACT
-              </Link>
-            </div>
+            <Link
+              href="/testimonial"
+              className="text-sm font-semibold text-black transition duration-300 ease-in-out hover:text-yellow-500"
+            >
+              TESTIMONIAL
+            </Link>
+
+            <Link
+              href="/contact"
+              className="text-sm font-semibold text-black transition duration-300 ease-in-out hover:text-yellow-500"
+            >
+              CONTACT
+            </Link>
+
           </nav>
 
           {/* Desktop Action Buttons */}
           <div className="hidden items-center justify-between gap-2 xl:flex">
+
             <Link
               href="/cv/Cvdownload.pdf"
               className="w-34 rounded-lg bg-blue-900 py-2 text-center text-sm font-bold text-white transition duration-300 hover:bg-yellow-500"
@@ -101,6 +94,7 @@ export default function Navbar() {
             >
               LETS TALK
             </Link>
+
           </div>
 
           {/* Mobile and Tablet Menu Button */}
@@ -116,15 +110,19 @@ export default function Navbar() {
           >
             {isMenuOpen ? <IoClose /> : <GiHamburgerMenu />}
           </button>
+
         </header>
 
         {/* Mobile and Tablet Navigation Menu */}
         {isMenuOpen && (
           <div
             id="mobile-navigation"
-            className="fixed inset-x-0 top-[calc(4.375rem+4.375rem)] z-40 max-h-[calc(100vh-8.75rem)] overflow-y-auto border-t border-gray-200 bg-white px-5 py-5 shadow-lg sm:px-8 lg:hidden"
+            className="absolute left-0 top-full z-50 w-full max-h-[calc(100vh-5rem)] overflow-y-auto border-t border-gray-200 bg-white px-5 py-5 shadow-lg sm:px-8 lg:hidden"
           >
+
+            {/* Navigation Links */}
             <nav className="flex flex-col gap-1">
+
               <Link
                 href="/"
                 onClick={closeMenu}
@@ -164,52 +162,33 @@ export default function Navbar() {
               >
                 CONTACT
               </Link>
+
             </nav>
 
             {/* Mobile and Tablet Action Buttons */}
-            {/* Desktop Action Buttons */}
-            <div className="hidden shrink-0 items-center justify-between gap-2 xl:flex">
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 mt-4 px-4">
+
               <Link
-                href="/cv/Cvdownload.png"
-                className="w-34 rounded-lg bg-blue-900 py-2 text-center text-sm font-bold text-white transition duration-300 hover:yellow-blue-500"
+                href="/cv/Cvdownload.pdf"
+                onClick={closeMenu}
+                className="rounded-lg bg-blue-900 px-4 py-3 text-center text-sm font-bold text-white transition duration-300 hover:bg-blue-800"
               >
-                View Cv
+                View CV
               </Link>
 
               <Link
                 href="/contact"
-                className="w-34 rounded-lg bg-yellow-500 py-2 text-center text-sm font-bold text-white transition duration-300 hover:bg-blue-900"
+                onClick={closeMenu}
+                className="rounded-lg bg-yellow-500 px-4 py-3 text-center text-sm font-bold text-white transition duration-300 hover:bg-blue-900"
               >
-                Let Talk
-              </Link>
-            </div>
-
-            {/* Mobile and Tablet Controls */}
-            <div className="flex shrink-0 items-center gap-2 xl:hidden">
-              {/* Register Button */}
-              <Link
-                href="/cv/Cvdownload.pdf"
-                className="rounded-lg bg-blue-900 px-3 py-2 text-xs font-bold text-white transition duration-300 hover:bg-blue-800 sm:px-4 sm:text-sm"
-              >
-                View Cv
+                LET&apos;S TALK
               </Link>
 
-              {/* Hamburger / Close Button */}
-              <button
-                type="button"
-                onClick={() => setIsMenuOpen(!isMenuOpen)}
-                className="flex items-center justify-center rounded-md p-2 text-2xl text-blue-900 transition duration-300 hover:bg-gray-100"
-                aria-label={
-                  isMenuOpen ? "Close navigation menu" : "Open navigation menu"
-                }
-                aria-expanded={isMenuOpen}
-                aria-controls="mobile-navigation"
-              >
-                {isMenuOpen ? <IoClose /> : <GiHamburgerMenu />}
-              </button>
             </div>
+
           </div>
         )}
+
       </div>
     </>
   );

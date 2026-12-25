@@ -10,10 +10,10 @@ export default function ButtonList({ buttonObj }) {
   };
 
   return (
-    <div>
+    <div className="w-full sm:w-auto">
       <Link
         href={buttonObj.link}
-        className={`w-50 h-auto py-2 px-4 border cursor-pointer font-bold rounded-3xl inline-block text-center ${colors[buttonObj.bg]} ${colors[buttonObj.color]}`}
+        className={`w-full sm:w-50 h-auto py-2 px-4 border cursor-pointer font-bold rounded-3xl inline-block text-center text-sm md:text-base ${colors[buttonObj.bg]} ${colors[buttonObj.color]}`}
       >
         {buttonObj.content}
       </Link>

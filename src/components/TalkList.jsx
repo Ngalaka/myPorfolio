@@ -2,15 +2,18 @@ import React from "react";
 
 export default function TalkList({ idObj, respObj }) {
   return (
-    <>
-      <li className="px-2 py-2">
-        <div className="flex justify-between items-center gap-4">
-          <div className="w-10 h-8 rounded-full text-yellow-500 bg-white font-bold flex flex-col justify-center items-center text-center">
-            {idObj.id}
-          </div>
-          <p className="text-white">{respObj.responds}</p>
+    <li className="w-full px-2 sm:px-4 py-3">
+      <div className="w-full flex justify-start items-center gap-3 sm:gap-4">
+        {/* Number */}
+        <div className="w-9 h-9 sm:w-10 sm:h-10 shrink-0 rounded-full text-yellow-500 bg-white font-bold flex justify-center items-center text-center text-sm sm:text-base">
+          {idObj.id}
         </div>
-      </li>
-    </>
+
+        {/* Contact Response */}
+        <p className="flex-1 text-white text-sm sm:text-base leading-6 break-words">
+          {respObj.responds}
+        </p>
+      </div>
+    </li>
   );
 }

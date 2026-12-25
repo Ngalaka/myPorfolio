@@ -4,11 +4,12 @@ import React from "react";
 export default function FooterTalk() {
   return (
     <>
-      <div>
+      <div className="w-full sm:w-auto">
         <h1 className="text-white font-bold text-xl">
           Let&apos;s Work Together
         </h1>
-        <p className="w-80 text-white/80 text-sm font-bold">
+
+        <p className="w-full sm:w-80 text-white/80 text-sm font-bold">
           Have an idea, project, or skill you want to develop? Let&apos;s turn
           your ideas into reality through practical project building, hands-on
           training, and personalized mentorship. Together, we&apos;ll build,
