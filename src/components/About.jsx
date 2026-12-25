@@ -2,6 +2,7 @@
 import Image from "next/image";
 import React from "react";
 import InformContact from "./InformContact";
+import SkillsSpecialization from "./SkillsSpecialization";
 
 export default function About() {
   return (
@@ -16,6 +17,18 @@ export default function About() {
               alt="Picture"
               className="w-[80%] h-[80%] object-cover rounded-full "
             />
+            <div className="text-center py-4">
+              <h1 className="text-5xl text-blue-900 font-extrabold">
+                Gift Ngalaka
+              </h1>
+              <span className="text-xl text-yellow-500 font-extrabold">
+                Freelance in Web Development
+              </span>
+            </div>
+          </div>
+
+          <div>
+            <SkillsSpecialization />
           </div>
         </div>
 

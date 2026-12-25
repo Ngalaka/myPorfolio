@@ -10,7 +10,6 @@ export default function Hero() {
         <div className="w-full h-auto flex justify-between items-center gap-4  px-24">
           <div className="">
             <h2 className="font-bold text-xl text-yellow-600">
-              {" "}
               HELLO I&apos;M
             </h2>
             <h1 className="font-bold text-6xl text-yellow-600">

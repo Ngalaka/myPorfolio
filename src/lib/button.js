@@ -4,6 +4,7 @@ export const button = [
     content: "HIRE ME",
     bg: "orange",
     color: "white",
+    link: "/contact",
   },
 
   {
@@ -11,5 +12,6 @@ export const button = [
     content: "VIEW MY CV",
     bg: "red",
     color: "black",
+    link: "/hireMe",
   },
 ];

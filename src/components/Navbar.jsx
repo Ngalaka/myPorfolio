@@ -169,7 +169,7 @@ export default function Navbar() {
             {/* Desktop Action Buttons */}
             <div className="hidden shrink-0 items-center justify-between gap-2 xl:flex">
               <Link
-                href="/contact"
+                href="/hireMe"
                 className="w-34 rounded-lg bg-blue-900 py-2 text-center text-sm font-bold text-white transition duration-300 hover:bg-blue-800"
               >
                 Register
