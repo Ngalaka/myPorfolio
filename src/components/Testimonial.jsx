@@ -1,4 +1,3 @@
-
 import React from "react";
 import Testimonials from "./Testimonials";
 
@@ -6,9 +5,7 @@ export default function Testimonial() {
   return (
     <>
       <section className="w-full py-10 sm:py-12 lg:py-16 px-4 sm:px-6 lg:px-5 bg-gray-100">
-
         <div className="w-full max-w-6xl mx-auto">
-
           {/* Section Heading */}
           <h2 className="text-2xl sm:text-3xl lg:text-3xl font-bold text-center mb-4 text-yellow-500">
             What Our Students Say
@@ -21,7 +18,6 @@ export default function Testimonial() {
 
           {/* Testimonial Cards */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6 lg:gap-8">
-
             {/* Student One */}
             <div className="w-full bg-white rounded-xl shadow-md overflow-hidden">
               <video
@@ -57,9 +53,7 @@ export default function Testimonial() {
               </video>
 
               <div className="p-4 sm:p-5">
-                <h3 className="font-bold text-base sm:text-lg">
-                  Mr David
-                </h3>
+                <h3 className="font-bold text-base sm:text-lg">Mr David</h3>
                 <p className="text-gray-600 text-xs sm:text-sm mt-1">
                   Full Stack Web Development Student
                 </p>
@@ -79,15 +73,12 @@ export default function Testimonial() {
               </video>
 
               <div className="p-4 sm:p-5">
-                <h3 className="font-bold text-base sm:text-lg">
-                  Miss Olamide
-                </h3>
+                <h3 className="font-bold text-base sm:text-lg">Miss Olamide</h3>
                 <p className="text-gray-600 text-xs sm:text-sm mt-1">
                   Full Stack Web Development Student
                 </p>
               </div>
             </div>
-
           </div>
         </div>
       </section>

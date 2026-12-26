@@ -11,7 +11,7 @@ export default function Testimonials() {
       {/* Testimonial One */}
       <div className="w-full py-5 border-b border-yellow-500">
         <span className="block font-bold text-lg sm:text-xl text-black/70 text-center mb-3">
-          Tonton Python & Django API Web Developer in Loctech
+          Iyange David Terver
         </span>
 
         <p className="text-sm sm:text-base leading-7 text-gray-700 text-justify">
@@ -26,7 +26,7 @@ export default function Testimonials() {
       {/* Testimonial Two */}
       <div className="w-full py-5 border-b border-yellow-500">
         <span className="block font-bold text-lg sm:text-xl text-black/70 text-center mb-3">
-          Obel Software Development in Loctech Training Institute
+          Abdulazeez Abdulwahab
         </span>
 
         <p className="text-sm sm:text-base leading-7 text-gray-700 text-justify">
@@ -41,7 +41,7 @@ export default function Testimonials() {
       {/* Testimonial Three */}
       <div className="w-full py-5 border-b border-yellow-500">
         <span className="block font-bold text-lg sm:text-xl text-black/70 text-center mb-3">
-          Roland Web Developer Jenga Tech Abia State, Nigeria
+          Sunday Jennifer Ufedo
         </span>
 
         <p className="text-sm sm:text-base leading-7 text-gray-700 text-justify">
@@ -56,7 +56,7 @@ export default function Testimonials() {
       {/* Testimonial Four */}
       <div className="w-full py-5">
         <span className="block font-bold text-lg sm:text-xl text-black/70 text-center mb-3">
-          Olamide Farida Student of Nogtech Training Institute
+          Olamide Farida
         </span>
 
         <p className="text-sm sm:text-base leading-7 text-gray-700 text-justify">
